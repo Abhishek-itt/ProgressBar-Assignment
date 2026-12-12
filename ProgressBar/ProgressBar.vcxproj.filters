@@ -1,0 +1,138 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{4FC737F1-C7A5-4376-A066-2A32D752A2FF}</UniqueIdentifier>
+      <Extensions>cpp;c;cc;cxx;c++;cppm;ixx;def;odl;idl;hpj;bat;asm;asmx</Extensions>
+    </Filter>
+    <Filter Include="Header Files">
+      <UniqueIdentifier>{93995380-89BD-4b04-88EB-625FBE52EBFB}</UniqueIdentifier>
+      <Extensions>h;hh;hpp;hxx;h++;hm;inl;inc;ipp;xsd</Extensions>
+    </Filter>
+    <Filter Include="Resource Files">
+      <UniqueIdentifier>{67DA6AB6-F800-4c08-8B7A-83BB121AAD01}</UniqueIdentifier>
+      <Extensions>rc;ico;cur;bmp;dlg;rc2;rct;bin;rgs;gif;jpg;jpeg;jpe;resx;tiff;tif;png;wav;mfcribbon-ms</Extensions>
+    </Filter>
+    <Filter Include="Header Files\app">
+      <UniqueIdentifier>{0f4392a0-19ff-4392-8181-9335442df592}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\core">
+      <UniqueIdentifier>{c01b221a-95d6-410a-8dcf-ea2ce7c9d88f}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\task">
+      <UniqueIdentifier>{bdca1ee3-c664-40ef-ae57-0b952c5776f5}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\ui">
+      <UniqueIdentifier>{4cd5985b-9403-4cb4-843d-bd8cdcfd6d17}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\app">
+      <UniqueIdentifier>{989e9c72-f056-4fce-bb3a-b9f83f3b4632}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\core">
+      <UniqueIdentifier>{2c0bd273-9e87-4fbd-9af6-ae8941009a03}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\task">
+      <UniqueIdentifier>{f7a0573f-5657-49a0-93dd-57b4cad76122}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\ui">
+      <UniqueIdentifier>{d98d2dcc-f516-4426-8988-0aadb8dce0e1}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\ui\win32">
+      <UniqueIdentifier>{21780323-1e5a-4dd5-89fa-34bf5ba08683}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\ui\win32">
+      <UniqueIdentifier>{54122490-481b-4741-a662-4a6f93d54a3a}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="inc\app\ConsoleHost.h">
+      <Filter>Header Files\app</Filter>
+    </ClInclude>
+    <ClInclude Include="inc\app\ConsoleMenu.h">
+      <Filter>Header Files\app</Filter>
+    </ClInclude>
+    <ClInclude Include="inc\app\TaskSession.h">
+      <Filter>Header Files\app</Filter>
+    </ClInclude>
+    <ClInclude Include="inc\app\SessionCoordinator.h">
+      <Filter>Header Files\app</Filter>
+    </ClInclude>
+    <ClInclude Include="inc\core\ITaskRunner.h">
+      <Filter>Header Files\core</Filter>
+    </ClInclude>
+    <ClInclude Include="inc\core\ITaskObserver.h">
+      <Filter>Header Files\core</Filter>
+    </ClInclude>
+    <ClInclude Include="inc\core\IProgressView.h">
+      <Filter>Header Files\core</Filter>
+    </ClInclude>
+    <ClInclude Include="inc\core\ITask.h">
+      <Filter>Header Files\core</Filter>
+    </ClInclude>
+    <ClInclude Include="inc\core\ITaskContext.h">
+      <Filter>Header Files\core</Filter>
+    </ClInclude>
+    <ClInclude Include="inc\core\ObserverSubscription.h">
+      <Filter>Header Files\core</Filter>
+    </ClInclude>
+    <ClInclude Include="inc\core\TaskMonitor.h">
+      <Filter>Header Files\core</Filter>
+    </ClInclude>
+    <ClInclude Include="inc\core\TaskStatus.h">
+      <Filter>Header Files\core</Filter>
+    </ClInclude>
+    <ClInclude Include="inc\task\TaskRunner.h">
+      <Filter>Header Files\task</Filter>
+    </ClInclude>
+    <ClInclude Include="inc\task\SimulatedTask.h">
+      <Filter>Header Files\task</Filter>
+    </ClInclude>
+    <ClInclude Include="inc\ui\IProgressWindow.h">
+      <Filter>Header Files\ui</Filter>
+    </ClInclude>
+    <ClInclude Include="inc\ui\ProgressBarUi.h">
+      <Filter>Header Files\ui</Filter>
+    </ClInclude>
+    <ClInclude Include="inc\ui\win32\ProgressControls.h">
+      <Filter>Header Files\ui\win32</Filter>
+    </ClInclude>
+    <ClInclude Include="inc\ui\win32\Win32ProgressWindow.h">
+      <Filter>Header Files\ui\win32</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="src\app\ConsoleHost.cpp">
+      <Filter>Source Files\app</Filter>
+    </ClCompile>
+    <ClCompile Include="src\app\ConsoleMenu.cpp">
+      <Filter>Source Files\app</Filter>
+    </ClCompile>
+    <ClCompile Include="src\app\TaskSession.cpp">
+      <Filter>Source Files\app</Filter>
+    </ClCompile>
+    <ClCompile Include="src\app\SessionCoordinator.cpp">
+      <Filter>Source Files\app</Filter>
+    </ClCompile>
+    <ClCompile Include="src\core\TaskMonitor.cpp">
+      <Filter>Source Files\core</Filter>
+    </ClCompile>
+    <ClCompile Include="src\main.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="src\task\TaskRunner.cpp">
+      <Filter>Source Files\task</Filter>
+    </ClCompile>
+    <ClCompile Include="src\task\SimulatedTask.cpp">
+      <Filter>Source Files\task</Filter>
+    </ClCompile>
+    <ClCompile Include="src\ui\ProgressBarUi.cpp">
+      <Filter>Source Files\ui</Filter>
+    </ClCompile>
+    <ClCompile Include="src\ui\win32\ProgressControls.cpp">
+      <Filter>Source Files\ui\win32</Filter>
+    </ClCompile>
+    <ClCompile Include="src\ui\win32\Win32ProgressWindow.cpp">
+      <Filter>Source Files\ui\win32</Filter>
+    </ClCompile>
+  </ItemGroup>
+</Project>

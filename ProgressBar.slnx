@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="ProgressBar/ProgressBar.vcxproj" Id="f754cf3a-fc93-4ace-997a-149e1151314b" />
+</Solution>

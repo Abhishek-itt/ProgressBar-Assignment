@@ -1,0 +1,44 @@
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Build output
+x64/
+x86/
+ARM/
+ARM64/
+[Dd]ebug/
+[Rr]elease/
+[Oo]ut/
+
+# Intermediate and binary files
+*.obj
+*.o
+*.pch
+*.pdb
+*.idb
+*.ilk
+*.iobj
+*.ipdb
+*.exp
+*.lib
+*.dll
+*.exe
+*.tlog
+*.log
+*.recipe
+*.lastbuildstate
+*.res
+
+# IntelliSense database
+*.db
+*.opendb
+*.VC.db
+*.VC.opendb
+ipch/
+
+# Keep the files placed in Executable/
+!Executable/**
